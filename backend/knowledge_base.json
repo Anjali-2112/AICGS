@@ -1,0 +1,732 @@
+{
+  "careers": [
+    {
+      "id": "software_engineer",
+      "title": "Software Engineer",
+      "path_type": "Direct",
+      "majors": ["Computer Science"],
+      "description": "Designs, develops, and tests software applications. Focuses on writing clean, scalable code and architectural patterns to solve complex computing problems.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Data Structures & Algorithms in Java/Python",
+              "Object-Oriented Programming (OOP) & Design Patterns"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Relational Database Systems (SQL) & NoSQL Foundations",
+              "Web Architectures: HTTP, RESTful APIs, and Client-Server Models"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Operating Systems & Concurrent Programming",
+              "Software Engineering Methodologies, Git, & CI/CD Pipelines"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "System Design & Distributed Architectures",
+              "Introduction to Cloud Platforms (AWS/GCP) & Docker Containers"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "AWS Certified Developer - Associate",
+            "provider": "Amazon Web Services",
+            "url": "https://aws.amazon.com/certification/certified-developer-associate/"
+          },
+          {
+            "name": "Google IT Automation with Python Professional Certificate",
+            "provider": "Coursera",
+            "url": "https://www.coursera.org/professional-certificates/google-it-automation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clinical_research_associate",
+      "title": "Clinical Research Associate",
+      "path_type": "Direct",
+      "majors": ["Biology"],
+      "description": "Monitors clinical trials, ensures safety guidelines are followed, and verifies clinical data to bring new medicines and therapies to market.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Human Anatomy & Physiology with Laboratory",
+              "Introduction to Cell & Molecular Biology"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Genetics, Mutation Analysis, and Bioenergetics",
+              "Biostatistics & Probability in Medical Research"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Clinical Trial Methodology & Protocol Design",
+              "Pharmacology, Drug Action, and Safety Profiles"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Regulatory Affairs (FDA, EMA) & Bioethics",
+              "Good Clinical Practice (GCP) & Data Auditing"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Certified Clinical Research Associate (CCRA)",
+            "provider": "Association of Clinical Research Professionals (ACRP)",
+            "url": "https://acrpnet.org/certification/"
+          },
+          {
+            "name": "Clinical Trials Specialization",
+            "provider": "Johns Hopkins University on Coursera",
+            "url": "https://www.coursera.org/specializations/clinical-trials"
+          }
+        ]
+      }
+    },
+    {
+      "id": "management_consultant",
+      "title": "Management Consultant",
+      "path_type": "Direct",
+      "majors": ["Business"],
+      "description": "Helps organizations solve complex strategic problems, improve operational efficiency, and drive business growth through data-driven analysis and change management.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Principles of Microeconomics & Corporate Finance",
+              "Financial Accounting & Managerial Report Analysis"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Organizational Behavior & Change Management Dynamics",
+              "Operations Management & Supply Chain Optimization"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Business Strategy Formulation & Competitive Advantage",
+              "Quantitative Analysis: Excel Modeling & Decision Trees"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Case Interview Preparation & Client Communication",
+              "Business Intelligence, Tableau, & Data-Driven Insights"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Project Management Professional (PMP)",
+            "provider": "Project Management Institute (PMI)",
+            "url": "https://www.pmi.org/certifications/project-management-pmp"
+          },
+          {
+            "name": "Business Analytics Specialization",
+            "provider": "Wharton School on Coursera",
+            "url": "https://www.coursera.org/specializations/business-analytics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "graphic_designer",
+      "title": "Graphic Designer",
+      "path_type": "Direct",
+      "majors": ["Arts"],
+      "description": "Creates visual concepts to communicate ideas that inspire, inform, and captivate consumers, utilizing layout, color, and typographic hierarchy.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Drawing & Composition: Form, Space, and Perspective",
+              "Color Theory & Spatial Relationships in Art"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Typography & Layout: Letterforms and Visual Heirarchy",
+              "Vector Illustration (Adobe Illustrator Foundations)"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Digital Photo Imaging (Adobe Photoshop Advanced Techniques)",
+              "Corporate Identity Systems, Branding, & Logo Design"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Responsive Web Layouts & Interactive Prototyping",
+              "Portfolio Building, Self-Marketing, & Freelance Practices"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Adobe Certified Professional in Graphic Design & Illustration",
+            "provider": "Adobe",
+            "url": "https://certiport.pearsonvue.com/Certifications/Adobe/"
+          },
+          {
+            "name": "Graphic Design Specialization",
+            "provider": "CalArts on Coursera",
+            "url": "https://www.coursera.org/specializations/graphic-design"
+          }
+        ]
+      }
+    },
+    {
+      "id": "counseling_psychologist",
+      "title": "Counseling Psychologist",
+      "path_type": "Direct",
+      "majors": ["Psychology"],
+      "description": "Provides guidance and therapy to individuals experiencing personal, social, or emotional difficulties, promoting mental health and developmental growth.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Introduction to General Psychology & Human Behavior",
+              "Lifespan Development: Childhood to Geriatrics"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Abnormal Psychology & Diagnostic Classification (DSM-5)",
+              "Theories of Personality & Psychotherapeutic Approaches"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Counseling Ethics, Law, & Professional Boundaries",
+              "Basic Interviewing Techniques & Active Listening Skills"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Group Dynamics, Family Systems, & Counselor Supervision",
+              "Multicultural Counseling & Community Mental Health"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Certified Associate Life Coach (CALC)",
+            "provider": "International Coaching Federation (ICF)",
+            "url": "https://coachingfederation.org/credentials-and-standards"
+          },
+          {
+            "name": "Introduction to Psychology",
+            "provider": "Yale University on Coursera",
+            "url": "https://www.coursera.org/learn/introduction-psychology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ui_ux_designer",
+      "title": "UI/UX Designer",
+      "path_type": "Pivot",
+      "majors": ["Computer Science", "Arts"],
+      "description": "Bridges the gap between engineering and visual arts. Designs user interfaces and constructs meaningful user experiences based on user testing and data.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Foundations of User Experience (UX) & Design Thinking",
+              "Visual Design Fundamentals: Alignment, Grids, and Color"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Wireframing & Interactive Prototyping in Figma",
+              "Information Architecture & User Navigation Flow Mapping"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Human-Computer Interaction (HCI) & Cognitive Principles",
+              "Usability Testing Methods, Eye-Tracking, & Data Synthesis"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Responsive Layouts, Component Systems, & UI Libraries",
+              "Collaborating with Developers & Designing for Web Standards"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Google UX Design Professional Certificate",
+            "provider": "Coursera",
+            "url": "https://www.coursera.org/professional-certificates/google-ux-design"
+          },
+          {
+            "name": "Interaction Design Specialist",
+            "provider": "Interaction Design Foundation (IxDF)",
+            "url": "https://www.interaction-design.org/courses"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bioinformatics_analyst",
+      "title": "Bioinformatics Analyst",
+      "path_type": "Pivot",
+      "majors": ["Biology", "Computer Science"],
+      "description": "Combines molecular biology with programming. Analyzes genomic sequences, proteomic structures, and large biological datasets using computational scripts.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Introduction to Genetics & Cellular Mechanisms",
+              "Introductory Python/R Programming for Data Science"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Biostatistics, Experimental Design & Statistical Inference",
+              "Database Management: SQL and Biological Repositories (NCBI)"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Genome Sequence Analysis & Alignment Algorithms (BLAST)",
+              "Computational Structural Biology & Molecular Modeling"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Machine Learning in Genomics & Next-Gen Sequencing (NGS)",
+              "Bioinformatics Pipeline Automation using Bash & Nextflow"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Bioinformatics Specialization",
+            "provider": "UC San Diego on Coursera",
+            "url": "https://www.coursera.org/specializations/bioinformatics"
+          },
+          {
+            "name": "Data Science with R Professional Certificate",
+            "provider": "HarvardX on edX",
+            "url": "https://www.edx.org/professional-certificate/harvardx-data-science"
+          }
+        ]
+      }
+    },
+    {
+      "id": "product_manager",
+      "title": "Product Manager",
+      "path_type": "Pivot",
+      "majors": ["Business", "Computer Science"],
+      "description": "Combines commercial strategy with tech execution. Translates business goals and technical capability into a prioritized software features roadmap.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Product Lifecycle Foundations & Strategic Framing",
+              "Market Research Methods, Competitor Analysis, & Surveys"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Agile Product Management, Scrum, & User Story Scoping",
+              "Product Analytics: Tracking User Events, SQL, & Retention"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "User-Centered Design Principles for Product Managers",
+              "Tech Literacy: Web Stacks, APIs, Databases & Deployments"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Product Launch (GTM) Strategies & PRD Writing",
+              "Negotiation, Conflict Resolution, & Leadership in Tech"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Professional Scrum Product Owner I (PSPO I)",
+            "provider": "Scrum.org",
+            "url": "https://www.scrum.org/professional-scrum-product-owner-i-certification"
+          },
+          {
+            "name": "Google Project Management Professional Certificate",
+            "provider": "Coursera",
+            "url": "https://www.coursera.org/professional-certificates/google-project-management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "creative_technologist",
+      "title": "Creative Technologist",
+      "path_type": "Pivot",
+      "majors": ["Arts", "Computer Science"],
+      "description": "Merges coding with fine arts. Builds physical interactive installations, VR/AR simulations, and experimental websites using software engines.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Introduction to Creative Coding (JavaScript/p5.js)",
+              "Digital Media Foundations & Creative Thinking"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Interactive Physical Computing (Arduino, Microcontrollers)",
+              "3D assets generation, Texturing & Polygon modeling"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Real-time Game Engines (Unity/Unreal) & C# Programming",
+              "Virtual & Augmented Reality (VR/AR) Interface Design"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Advanced CSS Animation & Immersive Web Experience Design",
+              "Final Interactive Installation: Capstone Portfolio Exhibit"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Unity Certified User: Programmer",
+            "provider": "Unity Technologies",
+            "url": "https://unity.com/products/unity-certifications/user-programmer"
+          },
+          {
+            "name": "Creative Coding Specialization",
+            "provider": "Kadenze / Coursera",
+            "url": "https://www.coursera.org/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ux_researcher",
+      "title": "UX Researcher",
+      "path_type": "Pivot",
+      "majors": ["Psychology", "Computer Science"],
+      "description": "Utilizes cognitive principles and statistical models to conduct qualitative interviews and quantitative usability studies to guide tech developers.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Cognitive Psychology & Human Factors in Computing",
+              "Qualitative User Interviewing & Active Observation Lab"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Quantitative Survey Design & Applied Behavioral Economics",
+              "A/B Testing, Statistics, & Usability Lab Instrumentation"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Contextual Inquiry, Diary Studies, & Card Sorting Methods",
+              "Figma Foundations & Interpreting Interaction Prototypes"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Synthesizing Research Insights, Personas, & Journey Maps",
+              "Communicating UX Strategy to Developers and Executives"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "User Research - Methods and Best Practices",
+            "provider": "Interaction Design Foundation (IxDF)",
+            "url": "https://www.interaction-design.org/courses/user-research-methods-and-best-practices"
+          },
+          {
+            "name": "Google UX Design Professional Certificate",
+            "provider": "Coursera",
+            "url": "https://www.coursera.org/professional-certificates/google-ux-design"
+          }
+        ]
+      }
+    },
+    {
+      "id": "technical_writer",
+      "title": "Technical Writer",
+      "path_type": "Wildcard",
+      "majors": ["Computer Science", "Arts", "Biology", "Business", "Psychology"],
+      "description": "Translates complex technical processes, API specifications, and operational guides into clear, accessible documentation for developers or end users.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Introduction to Technical & Scientific Writing",
+              "Document Design, Usability Principles, & Grid Layouts"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Writing for the Web, Style Guides (Microsoft/Chicago), & Plain Language",
+              "Markdown, Docs-as-Code Workflow, & Git/GitHub"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "API Documentation & Working with JSON/YAML Payloads",
+              "Basic Software Web Development: HTML, CSS, and Jekyll/Docusaurus"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Information Architecture & Single-Source Content Strategy",
+              "Developing Video Tutorials, Visual Diagrams, & Help Centers"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Technical Writing Certificate",
+            "provider": "Society for Technical Communication (STC)",
+            "url": "https://www.stc.org/certification/"
+          },
+          {
+            "name": "Writing Professional Engineering Reports",
+            "provider": "IEEE / Coursera",
+            "url": "https://www.coursera.org/learn/engineering-writing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sales_engineer",
+      "title": "Sales Engineer",
+      "path_type": "Wildcard",
+      "majors": ["Computer Science", "Business", "Biology", "Psychology", "Arts"],
+      "description": "Acts as the technical advisor in software sales. Conducts product demonstrations, writes technical responses to RFPs, and scopes out engineering solutions.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Fundamentals of SaaS Business Models & Product Architecture",
+              "Effective Technical Speaking & Presentation Strategies"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "B2B Sales Methodologies: SPIN & Challenger Sales Model",
+              "Cloud Technologies Fundamentals (Containers, Databases, APIs)"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Conducting Technical Discovery & Defining User Success Metrics",
+              "Scoping Proof of Concept (PoC) & Solution Engineering Design"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "RFP Responses, Proposal Writing, & Technical Objections Handling",
+              "Negotiation Tactics, Licensing Models, & Sales Operations"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Salesforce Certified Administrator",
+            "provider": "Salesforce",
+            "url": "https://trailhead.salesforce.com/en/credentials/administrator"
+          },
+          {
+            "name": "Sales Development Representative Professional Certificate",
+            "provider": "Salesforce on Coursera",
+            "url": "https://www.coursera.org/professional-certificates/salesforce-sales-development-representative"
+          }
+        ]
+      }
+    },
+    {
+      "id": "digital_marketing_specialist",
+      "title": "Digital Marketing Specialist",
+      "path_type": "Wildcard",
+      "majors": ["Business", "Arts", "Psychology", "Computer Science", "Biology"],
+      "description": "Applies analytics, content creation, and psychological insights to design ad campaigns, drive website traffic, and convert online visitors into loyal customers.",
+      "ideal_environment": "Remote",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Introduction to Marketing Strategy & Brand Development",
+              "Consumer Psychology & Behavioral Decision Making"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Search Engine Optimization (SEO) & Web Keyword Strategy",
+              "Content Marketing, Blogging, & Copywriting Best Practices"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Pay-Per-Click (PPC) Advertising: Google Ads & Paid Social",
+              "Google Analytics 4 (GA4) & Tracking UTM Marketing Parameters"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Email Marketing Automation, Lead Nurturing, & CRM Funnels",
+              "Conversion Rate Optimization (CRO) & A/B Page Testing"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Google Digital Marketing & E-commerce Certificate",
+            "provider": "Coursera",
+            "url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce"
+          },
+          {
+            "name": "Inbound Marketing Certification",
+            "provider": "HubSpot Academy",
+            "url": "https://academy.hubspot.com/courses/inbound-marketing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "healthcare_administrator",
+      "title": "Healthcare Administrator",
+      "path_type": "Wildcard",
+      "majors": ["Biology", "Psychology", "Business", "Computer Science", "Arts"],
+      "description": "Coordinates operations, medical records compliance, and team communication in clinics and hospitals to optimize patient care and clinical budgets.",
+      "ideal_environment": "Office",
+      "roadmap": {
+        "semesters": [
+          {
+            "semester": "Semester 1",
+            "courses": [
+              "Introduction to Public Health Systems & Healthcare Policy",
+              "Medical Terminology & Ethics in Healthcare Settings"
+            ]
+          },
+          {
+            "semester": "Semester 2",
+            "courses": [
+              "Healthcare Financial Accounting & Clinical Reimbursements",
+              "Compliance Regulations: HIPAA, EHR, & Medical Record Keeping"
+            ]
+          },
+          {
+            "semester": "Semester 3",
+            "courses": [
+              "Quality Improvement Methodologies & Clinical Risk Management",
+              "Human Resource Management in Healthcare & Shift Scheduling"
+            ]
+          },
+          {
+            "semester": "Semester 4",
+            "courses": [
+              "Healthcare Technology Systems & Telehealth Implementations",
+              "Hospital Operations Capstone: Simulating Clinic Optimization"
+            ]
+          }
+        ],
+        "certifications": [
+          {
+            "name": "Certified Associate in Healthcare Information and Management Systems (CAHIMS)",
+            "provider": "HIMSS",
+            "url": "https://www.himss.org/resources-certification/cahims"
+          },
+          {
+            "name": "Healthcare Organization Operations Specialization",
+            "provider": "Rutgers University on Coursera",
+            "url": "https://www.coursera.org/specializations/healthcare-organization-operations"
+          }
+        ]
+      }
+    }
+  ]
+}
