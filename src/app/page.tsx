@@ -137,7 +137,7 @@ export default function HomeApp() {
 
   const submitIntake = async () => {
     simulateLoading(async () => {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL || "/api";
       try {
         const response = await fetch(`${apiUrl}/recommend`, {
           method: "POST",
