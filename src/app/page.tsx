@@ -137,9 +137,8 @@ export default function HomeApp() {
 
   const submitIntake = async () => {
     simulateLoading(async () => {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || "/api";
       try {
-        const response = await fetch(`${apiUrl}/recommend`, {
+        const response = await fetch("/api/recommend", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -162,7 +161,7 @@ export default function HomeApp() {
         setStep(4); // Move to results step
       } catch (err) {
         console.error(err);
-        alert(`Could not connect to the FastAPI server at ${apiUrl}. Please check if the backend is running.`);
+        alert("Could not connect to the recommendation API. Please check your network connection and try again.");
       } finally {
         setLoading(false);
       }
